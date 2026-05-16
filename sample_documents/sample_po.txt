@@ -1,0 +1,80 @@
+================================================================================
+                         PURCHASE ORDER
+================================================================================
+
+PURCHASE ORDER #:  PO-2024-0099
+DATE ISSUED:       March 1, 2024
+STATUS:            APPROVED
+
+================================================================================
+BUYER (SHIP TO / BILL TO)                VENDOR (SHIP FROM)
+================================================================================
+MegaCorp Industries Inc                  Acme Technology Solutions LLC
+Procurement Department                   1234 Innovation Drive, Suite 500
+500 Corporate Blvd, Floor 12            San Francisco, CA 94105
+New York, NY 10001                       Vendor ID:   ACME-0042
+Contact: Sarah Johnson                   Contact:     Mike Chen
+Phone:   +1 (212) 555-0200              Phone:       +1 (415) 555-0100
+Email:   s.johnson@megacorp.com         Email:       sales@acmetech.io
+
+================================================================================
+DELIVERY & PAYMENT TERMS
+================================================================================
+Delivery Date:     April 14, 2024
+Delivery Address:  MegaCorp Industries Inc, 500 Corporate Blvd, NY 10001
+Shipping Method:   Electronic Delivery / SaaS Provisioning
+Payment Terms:     Net 30 from invoice date
+Currency:          USD
+
+================================================================================
+LINE ITEMS
+================================================================================
+ Item  Part Number      Description                         Qty   Unit $    Total
+--------------------------------------------------------------------------------
+  1    CLOUD-AWS-M03    Cloud Infrastructure (AWS)          1    $4,200.00  $4,200.00
+                        Monthly sub — March 2024
+
+  2    AI-PROC-UNIT     AI/ML Processing Credits            500     $0.85     $425.00
+                        GPT-4o vision API units
+
+  3    PS-SRML-HR       Professional Services               40    $225.00  $9,000.00
+                        Senior ML Engineer (hourly)
+
+  4    SUP-PREM-M03     Premium Support & Maintenance       1     $750.00    $750.00
+                        24/7 Priority — March 2024
+
+  5    LIC-DIP-SEAT     Document Intelligence Platform      5     $199.00    $995.00
+                        Per-seat annual (pro-rated)
+
+================================================================================
+                                            SUBTOTAL:      $15,370.00
+                                            TAX (9%):       $1,383.30
+                                            DISCOUNT:         -$500.00
+                                            ─────────────────────────────
+                                            ORDER TOTAL:   $16,253.30
+================================================================================
+
+APPROVALS
+================================================================================
+Requested By:   David Kim, VP of Engineering
+Email:          d.kim@megacorp.com
+Date:           2024-02-28
+
+Approved By:    Rachel Torres, Chief Procurement Officer
+Email:          r.torres@megacorp.com
+Approval Date:  2024-03-01
+Signature:      [Digitally Signed]
+
+================================================================================
+TERMS AND CONDITIONS
+================================================================================
+1. This Purchase Order is subject to MegaCorp's Standard Terms & Conditions.
+2. Vendor must reference PO number on all invoices and shipping documents.
+3. Partial deliveries must be pre-approved in writing.
+4. MegaCorp reserves the right to reject non-conforming goods/services.
+5. Payment will be made within 30 days of receipt of conforming invoice.
+6. All work must comply with applicable laws and MegaCorp's Supplier Code of Conduct.
+
+================================================================================
+Internal Ref: ERP-PO-2024-0099 | Budget Code: IT-INFRA-Q1-2024
+================================================================================

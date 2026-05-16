@@ -1,0 +1,184 @@
+[
+  {
+    "extraction_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "filename": "acme_invoice_march2024.pdf",
+    "document_type": "invoice",
+    "overall_confidence": 0.9420,
+    "needs_human_review": false,
+    "processing_time_ms": 4217.83,
+    "page_count": 1,
+    "text_extraction_used": false,
+    "data": {
+      "vendor_name": "Acme Technology Solutions LLC",
+      "vendor_name_confidence": 0.97,
+      "invoice_number": "INV-2024-0317",
+      "invoice_number_confidence": 0.99,
+      "invoice_date": "2024-03-15",
+      "invoice_date_confidence": 0.96,
+      "due_date": "2024-04-14",
+      "due_date_confidence": 0.94,
+      "line_items": [
+        {
+          "description": "Cloud Infrastructure (AWS) — Monthly subscription March 2024",
+          "quantity": 1,
+          "unit_price": 4200.00,
+          "total": 4200.00,
+          "confidence_score": 0.95
+        },
+        {
+          "description": "AI/ML Processing Credits (GPT-4o vision API units)",
+          "quantity": 500,
+          "unit_price": 0.85,
+          "total": 425.00,
+          "confidence_score": 0.91
+        },
+        {
+          "description": "Professional Services — Senior ML Engineer",
+          "quantity": 40,
+          "unit_price": 225.00,
+          "total": 9000.00,
+          "confidence_score": 0.93
+        },
+        {
+          "description": "Support & Maintenance (Premium) — March 2024",
+          "quantity": 1,
+          "unit_price": 750.00,
+          "total": 750.00,
+          "confidence_score": 0.98
+        },
+        {
+          "description": "Document Intelligence Platform — per-seat annual license (pro-rated)",
+          "quantity": 5,
+          "unit_price": 199.00,
+          "total": 995.00,
+          "confidence_score": 0.89
+        }
+      ],
+      "line_items_confidence": 0.932,
+      "subtotal": 15370.00,
+      "subtotal_confidence": 0.97,
+      "tax": 1383.30,
+      "tax_confidence": 0.95,
+      "total": 16253.30,
+      "total_confidence": 0.98,
+      "currency": "USD",
+      "currency_confidence": 0.99,
+      "payment_terms": "Net 30",
+      "payment_terms_confidence": 0.92
+    }
+  },
+  {
+    "extraction_id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "filename": "megacorp_po_march2024.pdf",
+    "document_type": "purchase_order",
+    "overall_confidence": 0.9280,
+    "needs_human_review": false,
+    "processing_time_ms": 3891.42,
+    "page_count": 1,
+    "text_extraction_used": true,
+    "data": {
+      "po_number": "PO-2024-0099",
+      "po_number_confidence": 0.99,
+      "buyer": "MegaCorp Industries Inc",
+      "buyer_confidence": 0.97,
+      "vendor": "Acme Technology Solutions LLC",
+      "vendor_confidence": 0.96,
+      "items": [
+        {
+          "description": "Cloud Infrastructure (AWS) — Monthly subscription March 2024",
+          "part_number": "CLOUD-AWS-M03",
+          "quantity": 1,
+          "unit_price": 4200.00,
+          "total": 4200.00,
+          "confidence_score": 0.94
+        },
+        {
+          "description": "AI/ML Processing Credits (GPT-4o vision API units)",
+          "part_number": "AI-PROC-UNIT",
+          "quantity": 500,
+          "unit_price": 0.85,
+          "total": 425.00,
+          "confidence_score": 0.90
+        },
+        {
+          "description": "Professional Services — Senior ML Engineer (hourly)",
+          "part_number": "PS-SRML-HR",
+          "quantity": 40,
+          "unit_price": 225.00,
+          "total": 9000.00,
+          "confidence_score": 0.92
+        },
+        {
+          "description": "Premium Support & Maintenance — March 2024",
+          "part_number": "SUP-PREM-M03",
+          "quantity": 1,
+          "unit_price": 750.00,
+          "total": 750.00,
+          "confidence_score": 0.97
+        },
+        {
+          "description": "Document Intelligence Platform — per-seat annual (pro-rated)",
+          "part_number": "LIC-DIP-SEAT",
+          "quantity": 5,
+          "unit_price": 199.00,
+          "total": 995.00,
+          "confidence_score": 0.88
+        }
+      ],
+      "items_confidence": 0.922,
+      "delivery_date": "2024-04-14",
+      "delivery_date_confidence": 0.91,
+      "total_value": 16253.30,
+      "total_value_confidence": 0.98,
+      "approver": "Rachel Torres",
+      "approver_confidence": 0.85
+    }
+  },
+  {
+    "extraction_id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "filename": "scanned_receipt_blurry.jpg",
+    "document_type": "invoice",
+    "overall_confidence": 0.4850,
+    "needs_human_review": true,
+    "processing_time_ms": 5643.11,
+    "page_count": 1,
+    "text_extraction_used": false,
+    "data": {
+      "vendor_name": "Best Buy Store #1042",
+      "vendor_name_confidence": 0.72,
+      "invoice_number": null,
+      "invoice_number_confidence": 0.30,
+      "invoice_date": "2024-03-08",
+      "invoice_date_confidence": 0.65,
+      "due_date": null,
+      "due_date_confidence": 0.10,
+      "line_items": [
+        {
+          "description": "USB-C Hub 7-Port",
+          "quantity": 1,
+          "unit_price": 49.99,
+          "total": 49.99,
+          "confidence_score": 0.60
+        },
+        {
+          "description": "[UNREADABLE ITEM — blurry]",
+          "quantity": null,
+          "unit_price": null,
+          "total": null,
+          "confidence_score": 0.15
+        }
+      ],
+      "line_items_confidence": 0.38,
+      "subtotal": null,
+      "subtotal_confidence": 0.25,
+      "tax": null,
+      "tax_confidence": 0.20,
+      "total": 59.47,
+      "total_confidence": 0.55,
+      "currency": "USD",
+      "currency_confidence": 0.80,
+      "payment_terms": null,
+      "payment_terms_confidence": 0.10
+    }
+  }
+]
